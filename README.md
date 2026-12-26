@@ -9,10 +9,11 @@ No account, no Google Play, no cloud: your data stays on your phone. The app upd
 Keep track of each family member's money.
 - Add family members, each with a photo.
 - Create income and expense categories, each with an icon.
-- Record operations month by month and see each month's opening balance, running balance and closing balance, per member or for the whole family.
-- Filter the month by category to see what you spent on, for example, groceries.
+- **Wallets**: say where each operation's money is kept or paid from (cash, card, food stamps, or your own), and record **transfers** between wallets, such as an ATM withdrawal.
+- Record operations month by month and see each month's opening balance, running balance and closing balance, per member or for the whole family, in total or broken down by wallet.
+- Filter the month by category and/or by wallet, to see, for example, what you spent on groceries or what's left in cash.
 - **Trends**: month-end balance and monthly income vs. expenses as charts and a table, over any period you choose.
-- A balance can never go negative: an expense larger than what's available is refused.
+- A balance can never go negative, in any wallet: an expense larger than what's available there is refused.
 
 ### 📝 Notes
 Save anything you want to find again later.
